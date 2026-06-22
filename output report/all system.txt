@@ -1,0 +1,50 @@
+# ============================================================
+# Start Simulation
+# ============================================================
+
+vsim work.TB_MUX_DEMUX_SYSTEM
+# End time: 19:20:22 on May 08,2026, Elapsed time: 0:00:54
+# Errors: 0, Warnings: 1
+# vsim work.TB_MUX_DEMUX_SYSTEM 
+# Start time: 19:20:22 on May 08,2026
+# Loading std.standard
+# Loading std.textio(body)
+# Loading ieee.std_logic_1164(body)
+# Loading work.tb_mux_demux_system(behavioral)
+# Loading work.mux_demux_system(structural)
+# Loading work.mux4bit(behavioral)
+# Loading work.demux4bit(behavioral)
+
+# ============================================================
+# Add Signals to Waveform
+# ============================================================
+
+add wave sim:/TB_MUX_DEMUX_SYSTEM/*
+
+# Optional formatting
+configure wave -namecolwidth 220
+configure wave -valuecolwidth 100
+configure wave -timelineunits ns
+
+# ============================================================
+# Run Simulation
+# ============================================================
+
+run 200 ns
+# ** Note: INFO: ALL SYSTEM TESTS PASSED
+#    Time: 50 ns  Iteration: 0  Instance: /tb_mux_demux_system
+
+# Fit waveform
+wave zoom full
+# {0 ps} {210 ns}
+
+# ============================================================
+# Finish
+# ============================================================
+
+echo "============================================"
+# ============================================
+echo " MUX_DEMUX_SYSTEM Simulation Finished "
+#  MUX_DEMUX_SYSTEM Simulation Finished 
+echo "============================================"
+# ============================================
